@@ -1,0 +1,12 @@
+C:\Carlos 24694\Examen ordinario Carlos Williamosn 24694\Examen ordinario Carlos Williamosn 24694\bin\Debug\Examen ordinario Carlos Williamosn 24694.exe.config
+C:\Carlos 24694\Examen ordinario Carlos Williamosn 24694\Examen ordinario Carlos Williamosn 24694\bin\Debug\Examen ordinario Carlos Williamosn 24694.exe
+C:\Carlos 24694\Examen ordinario Carlos Williamosn 24694\Examen ordinario Carlos Williamosn 24694\bin\Debug\Examen ordinario Carlos Williamosn 24694.pdb
+C:\Carlos 24694\Examen ordinario Carlos Williamosn 24694\Examen ordinario Carlos Williamosn 24694\bin\Debug\Examen ordinario Carlos Williamosn 24694.xml
+C:\Carlos 24694\Examen ordinario Carlos Williamosn 24694\Examen ordinario Carlos Williamosn 24694\obj\Debug\Examen ordinario Carlos Williamosn 24694.vbprojAssemblyReference.cache
+C:\Carlos 24694\Examen ordinario Carlos Williamosn 24694\Examen ordinario Carlos Williamosn 24694\obj\Debug\Examen_ordinario_Carlos_Williamosn_24694.Form1.resources
+C:\Carlos 24694\Examen ordinario Carlos Williamosn 24694\Examen ordinario Carlos Williamosn 24694\obj\Debug\Examen_ordinario_Carlos_Williamosn_24694.Resources.resources
+C:\Carlos 24694\Examen ordinario Carlos Williamosn 24694\Examen ordinario Carlos Williamosn 24694\obj\Debug\Examen ordinario Carlos Williamosn 24694.vbproj.GenerateResource.cache
+C:\Carlos 24694\Examen ordinario Carlos Williamosn 24694\Examen ordinario Carlos Williamosn 24694\obj\Debug\Examen ordinario Carlos Williamosn 24694.vbproj.CoreCompileInputs.cache
+C:\Carlos 24694\Examen ordinario Carlos Williamosn 24694\Examen ordinario Carlos Williamosn 24694\obj\Debug\Examen ordinario Carlos Williamosn 24694.exe
+C:\Carlos 24694\Examen ordinario Carlos Williamosn 24694\Examen ordinario Carlos Williamosn 24694\obj\Debug\Examen ordinario Carlos Williamosn 24694.xml
+C:\Carlos 24694\Examen ordinario Carlos Williamosn 24694\Examen ordinario Carlos Williamosn 24694\obj\Debug\Examen ordinario Carlos Williamosn 24694.pdb
